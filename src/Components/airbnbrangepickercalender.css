@@ -1,0 +1,166 @@
+.rdrInRange{
+  background-color: rgb(247, 247, 247) !important;
+  height: 40px !important;
+  color: black !important;
+  margin-top: -2.6px !important;
+}
+
+.rdrDay:has(.rdrStartEdge) .rdrDayNumber,
+.rdrDay:has(.rdrEndEdge) .rdrDayNumber {
+  background: black !important;
+  color: white !important;
+  border-radius: 50% !important;
+  width: 90% !important;
+  margin: auto !important;
+  height: 91% !important;
+}
+
+.rdrStartEdge{
+  background-color: rgb(247, 247, 247)  !important;
+  height: 40px !important;
+  margin-top: -2.6px !important;
+}
+
+.rdrEndEdge{
+  background-color: rgb(247, 247, 247) !important;
+  height: 40px !important;
+  margin-top: -2.6px !important;
+}
+
+.rdrDayInPreview {
+  background: rgba(180, 180, 180, 0.1) !important;  
+  border: none !important;
+}
+
+.rdrDayStartPreview,
+.rdrDayEndPreview  {
+  background: transparent !important;
+  border: 1px solid black !important;
+  border-radius: 50% !important;
+  color: black !important;
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: auto !important;
+}
+
+.rdrDay {
+  font-size: 15px !important;
+  font-weight: bolder !important;
+}
+
+.rdrDayNumber {
+  font-weight: 500 !important;
+  border: none !important;
+  text-decoration: none !important;
+}
+
+.rdrDayNumber span{
+  border: none !important;
+  text-decoration: none !important;
+}
+
+.rdrMonthPicker, .rdrYearPicker{
+  display: none !important;
+}
+
+.rdrMonthName{
+  text-align: center !important;
+  font-size: 17px;
+  color: black !important;
+  margin-top: -51px !important;
+}
+
+.rdrDay.rdrDayDisabled .rdrDayNumber span {
+  text-decoration: line-through !important;
+}
+
+.rdrDayDisabled{
+  background-color: transparent !important;
+  color: rgb(92, 92, 92) !important;
+}
+
+.rdrInRange ~ .rdrDayNumber span {
+  color: black !important;
+}
+
+.rdrMonths {
+  display: flex;
+  gap: 20px;
+}
+
+.rdrDay {
+  flex: 1 0 calc(14.28% - 4px); 
+}
+
+.rdrWeekDay{
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+.rdrNextPrevButton i {
+  display: none !important;
+  background-color: transparent !important;
+}
+
+.rdrNextPrevButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: transparent !important;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.rdrPprevButton::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 24 24'><polyline points='15 18 9 12 15 6' stroke='black' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 24 24'><polyline points='15 18 9 12 15 6' stroke='black' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background: black;
+  margin-top: 2px !important;
+  margin-left: 13px !important;
+  font-weight: 500;
+}
+
+.rdrNextButton::before {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 24 24'><polyline points='9 18 15 12 9 6' stroke='black' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 24 24'><polyline points='9 18 15 12 9 6' stroke='black' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background: black;
+  margin-top: 2px !important;
+  margin-left: -13px !important;
+}
+
+.rdrMonth {
+  width: 360px !important; 
+  min-width: 360px !important;
+}
+
+.rdrDateDisplayWrapper{
+    display: none !important;
+}
+
+.rdrDefinedRangesWrapper{
+    display: none !important;
+}
+
+.rdrDayNumber span:after {
+  display: none !important;
+}
+
+.rdrDayNumber span {
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+

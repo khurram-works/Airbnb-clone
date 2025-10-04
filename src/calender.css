@@ -1,0 +1,39 @@
+/* .rdrMonthAndYearWrapper {
+  display: none !important;
+} */
+
+/* Adjust spacing since header is gone */
+/* .rdrMonths {
+  padding-top: 0 !important;
+} */
+
+
+
+.rdrMonthName {
+  text-align: center !important;
+  font-weight: 600; /* optional: make it bolder */
+  font-size: 16px; 
+   color:#222;
+}
+
+/* Change all calendar date numbers */
+.rdrDayNumber span {
+  font-size: 14px;      
+  color: #2a2a2a;        
+  font-weight: 500;      
+} 
+
+.rdrWeekDay {
+  font-size: 14px;      /* adjust text size */
+  color: #222;          /* change color */
+  font-weight: 500;     /* make them bold or medium */
+  text-transform: uppercase;
+  
+}
+
+
+
+
+
+
+
